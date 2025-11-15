@@ -1,0 +1,43 @@
+# Auto normalize line endings
+* text=auto eol=lf
+
+# Explicitly specify common text file types
+*.cs      text diff=csharp
+*.csproj  text
+*.sln     text
+*.json    text
+*.yml     text
+*.yaml    text
+*.xml     text
+*.md      text
+*.ts      text
+*.js      text
+*.tsx     text
+*.css     text
+
+# UTF-8 for all text files
+* charset=utf-8
+
+# Treat project config as text
+*.props   text
+*.targets text
+
+# Ignore formatting diffs in .lock files
+*.lock    -diff
+
+# Images treated as binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.ico     binary
+*.pdf     binary
+
+# Migration snapshot diff improvement
+*ModelSnapshot.cs linguist-generated=true
+
+# Improve diff readability for C#
+*.cs diff=csharp
+
+# GitHub Linguist detection tweaks
+*.md linguist-language=Markdown

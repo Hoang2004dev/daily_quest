@@ -1,0 +1,92 @@
+﻿## --------- .NET BUILD ARTIFACTS ----------
+bin/
+obj/
+out/
+publish/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+## --------- USER / IDE SETTINGS ----------
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Rider / JetBrains
+.idea/
+
+# MonoDevelop
+*.userprefs
+
+## --------- SYSTEM FILES ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+
+## --------- DOTNET TOOLS ----------
+*.nupkg
+*.snk
+*.dbmdl
+
+## --------- SECRETS / SETTINGS ----------
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+.env
+.env.local
+.env.*
+
+# Vì dùng PostgreSQL nên tránh commit connection string nhạy cảm
+
+## --------- EF CORE MIGRATIONS ----------
+# Giữ lại thư mục Migrations nhưng bỏ file snapshot tự sinh nếu muốn
+# → Nếu dự án cần snapshot để update schema thì đừng ignore
+# Mặc định: KHÔNG ignore snapshot
+# Mở khóa nếu bạn muốn ignore snapshot:
+# *ModelSnapshot.cs
+
+## --------- LOGS ----------
+logs/
+*.log
+*.trace
+
+## --------- TEMP FILES ----------
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+
+## --------- TEST RESULTS ----------
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+## --------- DOCKER ----------
+docker-compose.override.yml
+.env.docker
+
+## --------- OS FILE LOCKS ----------
+*.lock
+
+## --------- MISC ----------
+*.bak
+*.old
+*.orig
+*.rej
